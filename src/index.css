@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-deep: #5B273A;
+  --color-rose-soft: #6D3147;
+  --color-rose-card: #7D3B53;
+  --color-rose-accent: #F7C6D4;
+  --color-gold: #E8C594;
+  --color-pearl: #FFF9FB;
+  --color-petal: #F2D8E0;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #5B273A;
+    color: #FFF9FB;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #5B273A;
+    color: #FFF9FB;
+  }
+}
+
+/* Subtle editorial rose grain */
+.paper-texture {
+  background-image: radial-gradient(rgba(247, 198, 212, 0.12) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* School notebook ruled lines for Chapter 03 */
+.notebook-lines {
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 29px,
+    rgba(247, 198, 212, 0.18) 29px,
+    rgba(247, 198, 212, 0.18) 30px
+  );
+  line-height: 30px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #5B273A;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(247, 198, 212, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(247, 198, 212, 0.7);
+}

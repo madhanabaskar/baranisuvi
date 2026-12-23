@@ -1,0 +1,15 @@
+HOW TO ADD YOUR REAL PHOTOS, VIDEO & MUSIC
+==========================================
+
+1. MUSIC (Required for the two-track audio experience):
+   - Place Track 1 (Intro / Story Music) at: public/music/intro-song.mp3
+   - Place Track 2 (Birthday Letter Music) at: public/music/letter-song.mp3
+
+2. PHOTOS (Optional — add as many real couple / Suvitha photos as you want):
+   - Place your photos inside: public/photos/
+   - Update the `src` paths in `src/data/storyContent.ts` (for hero.portraitSrc, chapter01.photoSrc, and chapter05.galleryItems).
+
+3. VIDEO (Optional — your personal video memory):
+   - Place your video inside: public/videos/
+   - Update `chapter05.videoItem.src` in `src/data/storyContent.ts`.
+
