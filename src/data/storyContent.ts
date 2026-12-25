@@ -125,7 +125,7 @@ export const STORY_CONTENT = {
     specialMemoryTitle: 'Mirror Hug & Bus Stand Story 🤍',
     specialMemoryParagraphs: [
       'Mirror munnadi hug panni photo edutha andha naal nyabagam irukka?',
-      'Nee kovichittu poitta. Naan bus stand varaikkum pinnaadi vandhu unna samaadhanam panna try pannen. Nee number block pannitta.',
+      'Nee kovichittu poitta. Naan bus stand varaikkum pinnaadi vandhu unna samaadhanam panna try pannen. En phone switch off agitu.',
       'Naan bus yerittu vera phone-la call pannen. Nee poitiya nu ketadhum bus-la irundhu irangi vandha.',
       'Appuram rendu perum pesi samaadhanam aagitom.',
       'Andha naalum namma story-la marakka mudiyadha oru memory dhaan.',
@@ -206,6 +206,15 @@ export const STORY_CONTENT = {
         dateLabel: 'Always You',
         aspect: 'portrait',
         placeholderHint: 'public/photos/suvii-6.webp',
+      },
+      {
+        id: 'mem-9',
+        type: 'image',
+        src: '/photos/memory-5.webp',
+        caption: 'Namma rendu peroda chinna world 🤍',
+        dateLabel: 'Us',
+        aspect: 'square',
+        placeholderHint: 'public/photos/memory-5.webp',
       },
     ] as MediaItem[],
     videoItem: {
